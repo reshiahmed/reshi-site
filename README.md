@@ -19,7 +19,7 @@ Includes a built-in optimized 4-column mobile-first footer spec — no external 
 ## Multilingual (built in, non-negotiable)
 
 Every site ships in **English + Arabic + Turkish** at minimum, with:
-- A visible language switcher (navbar + mobile menu), native language names, instant switch.
+- A visible language switcher (navbar + mobile menu) — collapsed to the current locale, dropdown on click, native language names, instant switch.
 - Lightweight typed React i18n context — `en/ar/tr` dictionaries, `useT()` hook, no heavy deps.
 - Full **RTL** for Arabic — `dir`/`lang` set on `<html>`, mirrored layout via logical utilities + Tailwind `rtl:` variants, Arabic-capable font.
 - Persisted locale choice (`localStorage`), Turkish diacritics verified, no hardcoded user-facing strings.
